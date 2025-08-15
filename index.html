@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air Writing Loose Threshold</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-core"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-converter"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs-backend-webgl"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/handpose"></script>
+</head>
+<body>
+    <div id="toolbar">
+        <button id="penBtn">Pen</button>
+        <button id="eraserBtn">Eraser</button>
+        <button id="clearBtn">Clear</button><br>
+        <label>Size: <input id="sizeSlider" type="range" min="1" max="20" value="4"></label><br>
+        <input type="color" id="colorPicker" value="#ff0000">
+    </div>
+    <video id="video" autoplay playsinline></video>
+    <canvas id="drawCanvas"></canvas>
+    <script src="script.js"></script>
+</body>
+</html>

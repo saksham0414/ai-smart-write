@@ -1,0 +1,34 @@
+
+body {
+    margin: 0;
+    overflow: hidden;
+    background: black;
+}
+#toolbar {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: rgba(255,255,255,0.7);
+    padding: 8px;
+    border-radius: 8px;
+    z-index: 10;
+}
+button, input[type=range] {
+    margin: 4px;
+    padding: 6px 12px;
+}
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+    z-index: -1;
+}
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
